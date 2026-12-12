@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Odd Bear — Oddbjørn Lona</title>
+<meta name="description" content="Oddbjørn Lona — IT application architect by day, indie game developer and Warhammer hobbyist by night. Welcome to The Odd Bear.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- CRT overlay -->
+<div class="crt" aria-hidden="true"></div>
+
+<!-- ============ HERO / TITLE SCREEN ============ -->
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <p class="hero-kicker">~ A personal quest log by ~</p>
+    <h1 class="hero-title">THE&nbsp;ODD&nbsp;BEAR</h1>
+    <p class="hero-sub">ODDBJØRN LONA &mdash; ARCHITECT BY DAY, GAME-SMITH BY NIGHT</p>
+    <p class="blink press-start">PRESS START &nbsp;<span class="hint">(or scroll down, adventurer)</span></p>
+    <div class="hero-sprite">
+      <img src="assets/img/gen/bear-knight.jpg" alt="Pixel-art bear knight mascot" width="220" height="220">
+    </div>
+  </div>
+  <p class="scroll-cue" aria-hidden="true">▼</p>
+</header>
+
+<!-- ============ MAIN MENU ============ -->
+<nav class="menu" id="menu" aria-label="Main menu">
+  <ul>
+    <li><a href="#career"    class="menu-item" data-sfx><span class="cursor">►</span>NEW GAME</a></li>
+    <li><a href="#games"     class="menu-item" data-sfx><span class="cursor">►</span>GAME VAULT</a></li>
+    <li><a href="#warhammer" class="menu-item" data-sfx><span class="cursor">►</span>WAR ROOM</a></li>
+    <li><a href="#contact"   class="menu-item" data-sfx><span class="cursor">►</span>SEND RAVEN</a></li>
+    <li><button class="menu-item sfx-toggle" id="sfxToggle" type="button" aria-pressed="false"><span class="cursor">►</span>SOUND: OFF</button></li>
+  </ul>
+</nav>
+
+<main>
+
+<!-- ============ 1. NEW GAME — CHARACTER SHEET ============ -->
+<section class="panel" id="career">
+  <h2 class="section-title">// NEW GAME</h2>
+
+  <div class="sheet">
+    <div class="sheet-portrait">
+      <div class="frame">
+        <img src="assets/img/gen/bear-knight.jpg" alt="Character portrait of The Odd Bear" width="180" height="180">
+      </div>
+      <p class="portrait-caption">PORTRAIT: THE ODD BEAR</p>
+      <dl class="sheet-stats-mini">
+        <div><dt>CLASS</dt><dd>Application Architect</dd></div>
+        <div><dt>LEVEL</dt><dd>24 (years on the field)</dd></div>
+        <div><dt>GUILD</dt><dd>Skuld, Oslo</dd></div>
+        <div><dt>SIDE QUEST</dt><dd>Independent consultant (Solona)</dd></div>
+        <div><dt>ALIGNMENT</dt><dd>Chaotic Clean-Coder</dd></div>
+        <div><dt>ORIGIN</dt><dd>Norway, via Brisbane (MSc IT, QUT)</dd></div>
+      </dl>
+    </div>
+
+    <div class="sheet-main">
+      <p class="lead">Years of experience as a software developer in application management teams —
+      governing, developing and maintaining the applications a business depends on.
+      Prefer to get my hands dirty with code and try out new things.</p>
+
+      <h3>STAT ROLL</h3>
+      <ul class="statbars">
+        <li data-value="95"><span class="stat-name">JAVA &amp; SPRING BOOT</span><span class="bar"><i></i></span><span class="stat-num">95</span></li>
+        <li data-value="90"><span class="stat-name">SQL / PL-SQL</span><span class="bar"><i></i></span><span class="stat-num">90</span></li>
+        <li data-value="85"><span class="stat-name">TEAM LEADERSHIP</span><span class="bar"><i></i></span><span class="stat-num">85</span></li>
+        <li data-value="80"><span class="stat-name">JAVASCRIPT</span><span class="bar"><i></i></span><span class="stat-num">80</span></li>
+        <li data-value="70"><span class="stat-name">ANDROID</span><span class="bar"><i></i></span><span class="stat-num">70</span></li>
+        <li data-value="65"><span class="stat-name">PHP (NOSTALGIA DAMAGE)</span><span class="bar"><i></i></span><span class="stat-num">65</span></li>
+      </ul>
+
+      <h3>QUEST LOG</h3>
+      <ol class="quests">
+        <li>
+          <span class="quest-status current">CURRENT</span>
+          <div><strong>Skuld</strong> <em>— VP, IT Application Architect (Oslo, 2013&ndash;)</em>
+          <p>Upgrading internal core systems and building the integrations between them and Skuld's
+          customer-facing applications. Web apps on Java / Spring Boot with JavaScript frontends;
+          earlier stints on Oracle Forms, ADF, PL/SQL and both native and Ionic Android apps.</p></div>
+        </li>
+        <li>
+          <span class="quest-status done">CLEARED</span>
+          <div><strong>Sopra Steria</strong> <em>— Senior System Consultant (Oslo, 2009&ndash;2013)</em>
+          <p>Scrum-based application management for Statens Pensjonskasse — including PERFORM,
+          one of the biggest agile projects in Norway. Java, Spring, Hibernate, Flex.</p></div>
+        </li>
+        <li>
+          <span class="quest-status done">CLEARED</span>
+          <div><strong>ICA Norge</strong> <em>— Software Developer (2006&ndash;2009)</em>
+          <p>Front-end and database business logic for retail systems. Java/JSF, Oracle PL/SQL, Spring.</p></div>
+        </li>
+        <li>
+          <span class="quest-status done">CLEARED</span>
+          <div><strong>The Early Campaigns</strong> <em>— UDI, Statistics Norway, Litmus, Taurus (2001&ndash;2006)</em>
+          <p>Oracle Forms &amp; Reports across the public sector, a data warehouse for the Australian
+          gaming industry, plus refugee-camp casework at UDI. Where the first XP was earned.</p></div>
+        </li>
+      </ol>
+
+      <h3>ACHIEVEMENTS UNLOCKED</h3>
+      <ul class="achievements">
+        <li>🏆 MSc Information Technology — Queensland University of Technology</li>
+        <li>📜 Sun Certified Java Programmer</li>
+        <li>🧩 OutSystems Associate Reactive Developer</li>
+        <li>🚀 Shipped 6 mobile games (see: Game Vault)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. GAME VAULT ============ -->
+<section class="panel" id="games">
+  <h2 class="section-title">// GAME VAULT</h2>
+  <p class="section-blurb">When I'm not architecting, I build and ship my own games. All available on
+  <a href="https://play.google.com/store/apps/developer?id=Oddbjorn+Lona" target="_blank" rel="noopener">Google&nbsp;Play</a> — insert coin to continue.</p>
+
+  <article class="flagship">
+    <div class="flagship-art">
+      <img src="assets/img/games/rpg-encounter.png" alt="RPG Encounter app icon" width="128" height="128">
+    </div>
+    <div class="flagship-body">
+      <h3>RPG ENCOUNTER <span class="tag flagship-tag">FLAGSHIP</span></h3>
+      <p>A growing compendium of <strong>2000+ encounters, quests, locations, campaign seeds and ideas</strong>
+      for pen &amp; paper roleplaying — D&amp;D, Pathfinder, Warhammer FRP and friends.
+      A random-encounter machine for dungeon masters who are stuck. On the store since <strong>2013</strong>.</p>
+      <p class="store-links">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.axehigh.rpg.encounters" target="_blank" rel="noopener">▶ GET IT ON GOOGLE PLAY</a>
+        <a class="btn" href="https://apps.apple.com/us/app/rpg-encounter/id819695082" target="_blank" rel="noopener">▶ DOWNLOAD ON THE APP STORE</a>
+      </p>
+    </div>
+  </article>
+
+  <div class="vault-grid">
+    <a class="game-card" href="https://play.google.com/store/apps/details?id=com.axehigh.blaze.knight" target="_blank" rel="noopener">
+      <img src="assets/img/games/blaze-knight.png" alt="Blaze Knight icon" width="96" height="96">
+      <h4>BLAZE KNIGHT</h4>
+      <p class="genre">ACTION</p>
+      <p>A knight literally on fire. Action-platformer mayhem.</p>
+    </a>
+    <a class="game-card" href="https://play.google.com/store/apps/details?id=com.axehigh.game.viper" target="_blank" rel="noopener">
+      <img src="assets/img/games/commander-viper.png" alt="Commander Viper icon" width="96" height="96">
+      <h4>COMMANDER VIPER</h4>
+      <p class="genre">ARCADE</p>
+      <p>Takes arcades back to the stars. Fly, dodge, survive.</p>
+    </a>
+    <a class="game-card" href="https://play.google.com/store/apps/details?id=com.axehigh.deepspacezero" target="_blank" rel="noopener">
+      <img src="assets/img/games/deep-space-zero.png" alt="Deep Space Zero icon" width="96" height="96">
+      <h4>DEEP SPACE ZERO</h4>
+      <p class="genre">ARCADE</p>
+      <p>Deep space. Zero mercy. Classic shoot-'em-up vibes.</p>
+    </a>
+    <a class="game-card" href="https://play.google.com/store/apps/details?id=com.axehigh.game.tankstorm" target="_blank" rel="noopener">
+      <img src="assets/img/games/shellstorm.png" alt="Shellstorm icon" width="96" height="96">
+      <h4>SHELLSTORM</h4>
+      <p class="genre">ACTION</p>
+      <p>Shells fly, storms roll. Tank warfare in miniature.</p>
+    </a>
+    <a class="game-card" href="https://play.google.com/store/apps/details?id=com.axehigh.platformer" target="_blank" rel="noopener">
+      <img src="assets/img/games/bladeheart.png" alt="Bladeheart icon" width="96" height="96">
+      <h4>BLADEHEART</h4>
+      <p class="genre">ACTION</p>
+      <p>Steel heart, sharper blade. A pixel platformer duel.</p>
+    </a>
+    <a class="game-card" href="https://play.google.com/store/apps/developer?id=Oddbjorn+Lona" target="_blank" rel="noopener">
+      <img src="assets/img/gen/game-vault-chest.jpg" alt="Treasure chest full of cartridges" width="96" height="96">
+      <h4>THE FULL VAULT</h4>
+      <p class="genre">+1</p>
+      <p>Every quest I've shipped, on the developer page.</p>
+    </a>
+  </div>
+</section>
+
+<!-- ============ 3. WAR ROOM ============ -->
+<section class="panel warroom" id="warhammer">
+  <h2 class="section-title">// WAR ROOM</h2>
+  <p class="section-blurb">Where the dice never stop rolling. Tabletop RPGs and Warhammer 40,000 —
+  because not every battle should be fought with an IDE.</p>
+
+  <div class="warroom-grid">
+    <div class="warroom-item">
+      <h3>🐉 TABLETOP RPG CAMPAIGNS</h3>
+      <p>Pen &amp; paper roleplaying — D&amp;D, Pathfinder, Warhammer FRP. When the group is stuck for
+      ideas, my own <a href="#games">RPG Encounter</a> app rolls them a hook: 2000+ encounters,
+      quests and campaign seeds, born from years of game nights.</p>
+    </div>
+    <div class="warroom-item">
+      <h3>💀 WARHAMMER 40,000</h3>
+      <p>In the grim darkness of the far future there is only war — and small pots of paint that
+      refuse to be thinned properly. Armies assembled, painted between deadlines, and always
+      one model away from being table-ready.</p>
+    </div>
+    <div class="warroom-item">
+      <h3>🎲 HOUSE RULES</h3>
+      <ul>
+        <li>A natural 20 outranks the project plan.</li>
+        <li>Thin your paints. (I never learn.)</li>
+        <li>Every campaign needs a spreadsheet. It's the architect in me.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="warroom-banner" role="img" aria-label="Grimdark gothic banner with imperial eagle and skull">
+    <!-- banner injected as background via CSS -->
+  </div>
+  <p class="warroom-quote">&ldquo;In the grim darkness of the far future, there is only WAR — and quarterly system upgrades.&rdquo;</p>
+</section>
+
+<!-- ============ 4. SEND RAVEN ============ -->
+<section class="panel" id="contact">
+  <h2 class="section-title">// SEND RAVEN</h2>
+  <p class="section-blurb">Want to talk architecture, games, or which Chaos God runs your legacy codebase? Pick a portal:</p>
+
+  <div class="contact-grid">
+    <a class="contact-card" href="https://www.linkedin.com/in/olona" target="_blank" rel="noopener">
+      <span class="contact-icon">💼</span>
+      <h4>LINKEDIN</h4>
+      <p>The professional save file — 24 years of XP, fully documented.</p>
+      <span class="btn">▶ OPEN PROFILE</span>
+    </a>
+    <a class="contact-card" href="https://play.google.com/store/apps/developer?id=Oddbjorn+Lona" target="_blank" rel="noopener">
+      <span class="contact-icon">🕹️</span>
+      <h4>GOOGLE PLAY</h4>
+      <p>The arcade cabinet — all six games, free to insert coin.</p>
+      <span class="btn">▶ ENTER ARCADE</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="highscores">
+    <h4>~ HIGH SCORES ~</h4>
+    <table>
+      <tr><td>1.</td><td>RPG</td><td>ENCOUNTER</td><td>002000+</td></tr>
+      <tr><td>2.</td><td>YEARS</td><td>OF CODE</td><td>000024</td></tr>
+      <tr><td>3.</td><td>GAMES</td><td>SHIPPED</td><td>000006</td></tr>
+      <tr><td>4.</td><td>DICE</td><td>CRIT FAILS</td><td>∞</td></tr>
+    </table>
+  </div>
+  <p class="footer-line">
+    <span class="coin" id="coinCounter">CREDITS: 000000</span> ·
+    <span id="coinHint" class="hint">press [C] to insert coin</span>
+  </p>
+  <p class="footer-line small">© 2026 Oddbjørn Lona · The Odd Bear · Built by hand with HTML, CSS &amp; JS — no framework survived the encounter.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
